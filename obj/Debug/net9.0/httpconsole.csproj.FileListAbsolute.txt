@@ -1,0 +1,14 @@
+C:\Users\Shawn\documents\projects\httpconsole\bin\Debug\net9.0\httpconsole.exe
+C:\Users\Shawn\documents\projects\httpconsole\bin\Debug\net9.0\httpconsole.deps.json
+C:\Users\Shawn\documents\projects\httpconsole\bin\Debug\net9.0\httpconsole.runtimeconfig.json
+C:\Users\Shawn\documents\projects\httpconsole\bin\Debug\net9.0\httpconsole.dll
+C:\Users\Shawn\documents\projects\httpconsole\bin\Debug\net9.0\httpconsole.pdb
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.AssemblyInfoInputs.cache
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.AssemblyInfo.cs
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.csproj.CoreCompileInputs.cache
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.dll
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\refint\httpconsole.dll
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.pdb
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\httpconsole.genruntimeconfig.cache
+C:\Users\Shawn\documents\projects\httpconsole\obj\Debug\net9.0\ref\httpconsole.dll
